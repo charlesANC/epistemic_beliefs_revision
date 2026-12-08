@@ -7,10 +7,7 @@ problem.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/charlesANC/jaamas_2026/blob/main/notebooks/CANPlus_Oplus_and_Planning.ipynb)
 
-The Colab button opens the notebook from the repository's `main` branch. The
-repository must be public and the notebook committed at that path for the link
-to work.
-
+The Colab button opens the notebook from the repository's `main` branch. 
 ## Project layout
 
 - [`src/`](src/) contains the application modules:
